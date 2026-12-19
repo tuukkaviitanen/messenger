@@ -2,7 +2,7 @@
 
 > Full Stack chat application using Node backend and React frontend. Currently includes a global chatroom and private chats.
 
-Check out live at https://messenger.tuukka.net
+~~Check out live at https://messenger.tuukka.net~~
 
 ## Summary
 
@@ -235,4 +235,3 @@ Client can be accessed in the localhost port that is printed to console after ru
 When running frontend separately in dev mode, client should be accessed in a separate URL that is printed to frontend dev server console.
 
 When running only the server, client can be accessed at the root path of the server URL.
-
